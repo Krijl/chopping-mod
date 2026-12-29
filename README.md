@@ -20,7 +20,7 @@ Put a log on the chopping block, take a splitting axe and chop it. Wood splits e
 ## Installation
 
 1. Install Minecraft Forge 47.2.0+ for Minecraft 1.20.1.
-2. Put `woodsplitter-1.6.2.jar` from the [`releases`](releases) folder into your `mods` folder.
+2. Put `woodsplitter-1.6.3.jar` from the [`releases`](releases) folder into your `mods` folder.
 3. Start the game.
 
 ## Build from source
@@ -31,7 +31,7 @@ You need JDK 17.
 ./gradlew build
 ```
 
-The ready jar appears in `build/libs/woodsplitter-1.6.2.jar`.
+The ready jar appears in `build/libs/woodsplitter-1.6.3.jar`.
 
 ## Author and license
 
@@ -63,7 +63,7 @@ The source code is public for viewing only. You may not copy, modify or distribu
 ## Установка
 
 1. Установи Minecraft Forge 47.2.0+ для Minecraft 1.20.1.
-2. Положи `woodsplitter-1.6.2.jar` из папки [`releases`](releases) в папку `mods`.
+2. Положи `woodsplitter-1.6.3.jar` из папки [`releases`](releases) в папку `mods`.
 3. Запусти игру.
 
 ## Сборка из исходников
@@ -74,7 +74,7 @@ The source code is public for viewing only. You may not copy, modify or distribu
 ./gradlew build
 ```
 
-Готовый jar появится в `build/libs/woodsplitter-1.6.2.jar`.
+Готовый jar появится в `build/libs/woodsplitter-1.6.3.jar`.
 
 ## Автор и лицензия
 

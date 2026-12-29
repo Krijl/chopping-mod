@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "woodsplitter:log_half_jungle"
+    },
+    {
+      "item": "woodsplitter:log_half_jungle"
+    },
+    {
+      "item": "woodsplitter:log_half_jungle"
+    }
+  ],
+  "result": {
+    "item": "woodsplitter:firewood_jungle",
+    "count": 1
+  }
+}

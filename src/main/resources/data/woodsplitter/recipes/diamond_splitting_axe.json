@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IS ",
+    " S "
+  ],
+  "key": {
+    "I": { "item": "minecraft:diamond" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "item": "woodsplitter:diamond_splitting_axe",
+    "count": 1
+  }
+}

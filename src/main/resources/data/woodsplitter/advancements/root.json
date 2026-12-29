@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "woodsplitter:splitting_axe"
+    },
+    "title": {
+      "translate": "advancements.woodsplitter.root.title"
+    },
+    "description": {
+      "translate": "advancements.woodsplitter.root.description"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "has_axe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "woodsplitter:splitting_axes"
+          }
+        ]
+      }
+    }
+  }
+}

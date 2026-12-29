@@ -1,0 +1,22 @@
+{
+  "parent": "woodsplitter:root",
+  "display": {
+    "icon": {
+      "item": "woodsplitter:woodpile"
+    },
+    "title": {
+      "translate": "advancements.woodsplitter.woodpile.title"
+    },
+    "description": {
+      "translate": "advancements.woodsplitter.woodpile.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "store": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

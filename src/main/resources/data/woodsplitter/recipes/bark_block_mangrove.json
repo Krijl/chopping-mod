@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "woodsplitter:bark_mangrove"
+    },
+    {
+      "item": "woodsplitter:bark_mangrove"
+    },
+    {
+      "item": "woodsplitter:bark_mangrove"
+    },
+    {
+      "item": "woodsplitter:bark_mangrove"
+    }
+  ],
+  "result": {
+    "item": "woodsplitter:bark_block_mangrove",
+    "count": 1
+  }
+}

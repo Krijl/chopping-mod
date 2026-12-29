@@ -1,0 +1,22 @@
+{
+  "parent": "woodsplitter:root",
+  "display": {
+    "icon": {
+      "item": "woodsplitter:chopping_block"
+    },
+    "title": {
+      "translate": "advancements.woodsplitter.lumberjack.title"
+    },
+    "description": {
+      "translate": "advancements.woodsplitter.lumberjack.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "fell_tree": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

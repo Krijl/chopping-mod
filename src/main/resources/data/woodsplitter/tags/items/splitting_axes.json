@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "woodsplitter:stone_splitting_axe",
+    "woodsplitter:copper_splitting_axe",
+    "woodsplitter:splitting_axe",
+    "woodsplitter:diamond_splitting_axe",
+    "woodsplitter:netherite_splitting_axe"
+  ]
+}

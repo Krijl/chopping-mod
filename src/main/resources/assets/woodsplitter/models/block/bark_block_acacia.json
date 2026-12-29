@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "woodsplitter:block/bark_block_acacia"
+  }
+}

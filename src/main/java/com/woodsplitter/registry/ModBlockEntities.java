@@ -1,0 +1,44 @@
+package com.woodsplitter.registry;
+
+import com.woodsplitter.WoodsplitterMod;
+import com.woodsplitter.block.ChoppingBlockEntity;
+import com.woodsplitter.block.SawmillBlockEntity;
+import com.woodsplitter.block.StoveBlockEntity;
+import com.woodsplitter.block.WoodpileBlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.registries.DeferredRegister;
+import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.registries.RegistryObject;
+
+public final class ModBlockEntities {
+    public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
+            DeferredRegister.create(ForgeRegistries.BLOCK_ENTITY_TYPES, WoodsplitterMod.MODID);
+
+    public static final RegistryObject<BlockEntityType<ChoppingBlockEntity>> CHOPPING_BLOCK =
+            BLOCK_ENTITIES.register("chopping_block", () -> BlockEntityType.Builder
+                    .of(ChoppingBlockEntity::new, ModBlocks.CHOPPING_BLOCK.get())
+                    .build(null));
+
+    public static final RegistryObject<BlockEntityType<WoodpileBlockEntity>> WOODPILE =
+            BLOCK_ENTITIES.register("woodpile", () -> BlockEntityType.Builder
+                    .of(WoodpileBlockEntity::new, ModBlocks.WOODPILE.get())
+                    .build(null));
+
+    public static final RegistryObject<BlockEntityType<SawmillBlockEntity>> SAWMILL =
+            BLOCK_ENTITIES.register("sawmill", () -> BlockEntityType.Builder
+                    .of(SawmillBlockEntity::new, ModBlocks.SAWMILL.get())
+                    .build(null));
+
+    public static final RegistryObject<BlockEntityType<StoveBlockEntity>> STOVE =
+            BLOCK_ENTITIES.register("stove", () -> BlockEntityType.Builder
+                    .of(StoveBlockEntity::new, ModBlocks.STOVE.get())
+                    .build(null));
+
+    private ModBlockEntities() {
+    }
+
+    public static void register(IEventBus bus) {
+        BLOCK_ENTITIES.register(bus);
+    }
+}

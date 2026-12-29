@@ -1,0 +1,30 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "woodsplitter:paper"
+    ]
+  },
+  "criteria": {
+    "has_chips": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "item": "woodsplitter:chips" }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "woodsplitter:paper"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_chips",
+      "has_the_recipe"
+    ]
+  ]
+}

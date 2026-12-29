@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "woodsplitter:chips" },
+    { "item": "woodsplitter:chips" },
+    { "item": "woodsplitter:chips" },
+    { "item": "minecraft:water_bucket" }
+  ],
+  "result": {
+    "item": "minecraft:paper",
+    "count": 1
+  }
+}

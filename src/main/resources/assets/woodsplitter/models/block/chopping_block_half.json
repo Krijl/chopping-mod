@@ -1,0 +1,48 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "woodsplitter:block/chopping_log_bark",
+    "side": "woodsplitter:block/chopping_block_side",
+    "top": "woodsplitter:block/chopping_block_top",
+    "bark": "woodsplitter:block/chopping_log_bark",
+    "end": "woodsplitter:block/chopping_log_split"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 10, 16],
+      "faces": {
+        "down": { "texture": "#side", "cullface": "down" },
+        "up": { "texture": "#top" },
+        "north": { "texture": "#side", "cullface": "north", "uv": [0, 6, 16, 16] },
+        "south": { "texture": "#side", "cullface": "south", "uv": [0, 6, 16, 16] },
+        "west": { "texture": "#side", "cullface": "west", "uv": [0, 6, 16, 16] },
+        "east": { "texture": "#side", "cullface": "east", "uv": [0, 6, 16, 16] }
+      }
+    },
+    {
+      "from": [3, 10, 3.5],
+      "to": [7.8, 16.5, 12.5],
+      "faces": {
+        "down": { "texture": "#bark", "uv": [0, 0, 4.8, 9] },
+        "up": { "texture": "#end", "uv": [0, 4, 4.8, 13] },
+        "north": { "texture": "#bark", "uv": [0, 0, 4.8, 6.5] },
+        "south": { "texture": "#bark", "uv": [0, 0, 4.8, 6.5] },
+        "west": { "texture": "#bark", "uv": [0, 0, 9, 6.5] },
+        "east": { "texture": "#end", "uv": [0, 0, 9, 6.5] }
+      }
+    },
+    {
+      "from": [8.2, 10, 3.5],
+      "to": [13, 16.5, 12.5],
+      "faces": {
+        "down": { "texture": "#bark", "uv": [0, 0, 4.8, 9] },
+        "up": { "texture": "#end", "uv": [4.8, 4, 0, 13] },
+        "north": { "texture": "#bark", "uv": [0, 0, 4.8, 6.5] },
+        "south": { "texture": "#bark", "uv": [0, 0, 4.8, 6.5] },
+        "west": { "texture": "#end", "uv": [0, 0, 9, 6.5] },
+        "east": { "texture": "#bark", "uv": [0, 0, 9, 6.5] }
+      }
+    }
+  ]
+}

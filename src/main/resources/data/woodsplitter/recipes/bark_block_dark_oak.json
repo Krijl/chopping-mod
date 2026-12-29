@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "woodsplitter:bark_dark_oak"
+    },
+    {
+      "item": "woodsplitter:bark_dark_oak"
+    },
+    {
+      "item": "woodsplitter:bark_dark_oak"
+    },
+    {
+      "item": "woodsplitter:bark_dark_oak"
+    }
+  ],
+  "result": {
+    "item": "woodsplitter:bark_block_dark_oak",
+    "count": 1
+  }
+}

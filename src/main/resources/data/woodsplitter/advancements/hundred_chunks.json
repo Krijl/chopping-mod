@@ -1,0 +1,22 @@
+{
+  "parent": "woodsplitter:root",
+  "display": {
+    "icon": {
+      "item": "woodsplitter:firewood_oak"
+    },
+    "title": {
+      "translate": "advancements.woodsplitter.hundred_chunks.title"
+    },
+    "description": {
+      "translate": "advancements.woodsplitter.hundred_chunks.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "chunks": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "woodsplitter:block/sawmill_top",
+    "front": "woodsplitter:block/sawmill_front",
+    "side": "woodsplitter:block/sawmill_side"
+  }
+}

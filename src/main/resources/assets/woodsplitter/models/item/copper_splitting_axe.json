@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "woodsplitter:item/copper_splitting_axe"
+  }
+}

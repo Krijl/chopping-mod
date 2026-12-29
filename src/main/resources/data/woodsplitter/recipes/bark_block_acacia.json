@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "woodsplitter:bark_acacia"
+    },
+    {
+      "item": "woodsplitter:bark_acacia"
+    },
+    {
+      "item": "woodsplitter:bark_acacia"
+    },
+    {
+      "item": "woodsplitter:bark_acacia"
+    }
+  ],
+  "result": {
+    "item": "woodsplitter:bark_block_acacia",
+    "count": 1
+  }
+}

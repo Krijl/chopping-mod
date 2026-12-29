@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "woodsplitter:firewood",
+    "woodsplitter:firewood_oak",
+    "woodsplitter:firewood_spruce",
+    "woodsplitter:firewood_birch",
+    "woodsplitter:firewood_jungle",
+    "woodsplitter:firewood_acacia",
+    "woodsplitter:firewood_dark_oak",
+    "woodsplitter:firewood_mangrove",
+    "woodsplitter:firewood_cherry"
+  ]
+}

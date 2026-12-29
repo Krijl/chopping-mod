@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "piece=none": { "model": "woodsplitter:block/chopping_block" },
+    "piece=log": { "model": "woodsplitter:block/chopping_block_log" },
+    "piece=half": { "model": "woodsplitter:block/chopping_block_half" }
+  }
+}

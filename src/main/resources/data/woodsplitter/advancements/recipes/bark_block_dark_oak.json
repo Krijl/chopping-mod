@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "rewards": {
+    "recipes": [
+      "woodsplitter:bark_block_dark_oak"
+    ]
+  },
+  "criteria": {
+    "has_bark": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "woodsplitter:bark_dark_oak"
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "woodsplitter:bark_block_dark_oak"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_bark",
+      "has_the_recipe"
+    ]
+  ]
+}

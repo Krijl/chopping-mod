@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "woodsplitter:block/sawmill"
+    },
+    "facing=east": {
+      "model": "woodsplitter:block/sawmill",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "woodsplitter:block/sawmill",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "woodsplitter:block/sawmill",
+      "y": 270
+    }
+  }
+}

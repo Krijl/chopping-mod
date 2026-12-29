@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "woodsplitter:log_half",
+    "woodsplitter:log_half_oak",
+    "woodsplitter:log_half_spruce",
+    "woodsplitter:log_half_birch",
+    "woodsplitter:log_half_jungle",
+    "woodsplitter:log_half_acacia",
+    "woodsplitter:log_half_dark_oak",
+    "woodsplitter:log_half_mangrove",
+    "woodsplitter:log_half_cherry"
+  ]
+}

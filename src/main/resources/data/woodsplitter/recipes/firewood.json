@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "woodsplitter:log_half"
+    },
+    {
+      "item": "woodsplitter:log_half"
+    },
+    {
+      "item": "woodsplitter:log_half"
+    }
+  ],
+  "result": {
+    "item": "woodsplitter:firewood",
+    "count": 1
+  }
+}

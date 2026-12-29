@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "woodsplitter:block/woodpile_top",
+    "side": "woodsplitter:block/woodpile_side"
+  }
+}

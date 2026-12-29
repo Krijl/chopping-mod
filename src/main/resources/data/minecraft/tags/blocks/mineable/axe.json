@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "woodsplitter:chopping_block",
+    "woodsplitter:bark_block",
+    "woodsplitter:woodpile",
+    "woodsplitter:bark_block_oak",
+    "woodsplitter:bark_block_spruce",
+    "woodsplitter:bark_block_birch",
+    "woodsplitter:bark_block_jungle",
+    "woodsplitter:bark_block_acacia",
+    "woodsplitter:bark_block_dark_oak",
+    "woodsplitter:bark_block_mangrove",
+    "woodsplitter:bark_block_cherry"
+  ]
+}

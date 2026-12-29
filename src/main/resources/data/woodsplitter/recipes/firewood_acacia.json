@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "woodsplitter:log_half_acacia"
+    },
+    {
+      "item": "woodsplitter:log_half_acacia"
+    },
+    {
+      "item": "woodsplitter:log_half_acacia"
+    }
+  ],
+  "result": {
+    "item": "woodsplitter:firewood_acacia",
+    "count": 1
+  }
+}

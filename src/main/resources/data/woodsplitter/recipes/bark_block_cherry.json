@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "woodsplitter:bark_cherry"
+    },
+    {
+      "item": "woodsplitter:bark_cherry"
+    },
+    {
+      "item": "woodsplitter:bark_cherry"
+    },
+    {
+      "item": "woodsplitter:bark_cherry"
+    }
+  ],
+  "result": {
+    "item": "woodsplitter:bark_block_cherry",
+    "count": 1
+  }
+}

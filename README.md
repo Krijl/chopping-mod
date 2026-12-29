@@ -1,5 +1,48 @@
 # Chopping Mod
 
+A realistic wood chopping mod for **Minecraft 1.20.1** on **Forge 47.2.0+** (mod id: `woodsplitter`).
+
+Put a log on the chopping block, take a splitting axe and chop it. Wood splits easier in cold biomes.
+
+## Features
+
+- **Chopping block** — put a log on it and hit it with a splitting axe. The log splits into chunks.
+- **Splitting axes** — stone, copper, iron, diamond and netherite. Durability and speed depend on the material.
+- **Tree felling** — hit a log of a standing tree with a splitting axe to fell the whole tree.
+- **Chunks, firewood and bark by wood type** — 8 wood species (oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry) plus common variants. Bark is used to craft bark blocks.
+- **Woodpile** — storage for firewood and chunks.
+- **Sawmill** — one input, one output, no fuel: a log turns into planks.
+- **Stove** — a wood-fired stove: three inputs, three outputs, fuel slot and ash.
+- **Stamina** — each axe hit drains your strength; the bar is shown on the screen.
+- **Advancements and stats** — `/woodsplitter stats` command.
+- **Config** — split chance, axe durability, fuel burn time and more.
+
+## Installation
+
+1. Install Minecraft Forge 47.2.0+ for Minecraft 1.20.1.
+2. Put `woodsplitter-1.6.2.jar` from the [`releases`](releases) folder into your `mods` folder.
+3. Start the game.
+
+## Build from source
+
+You need JDK 17.
+
+```bash
+./gradlew build
+```
+
+The ready jar appears in `build/libs/woodsplitter-1.6.2.jar`.
+
+## Author and license
+
+© 2026 MrKrijl Team. All rights reserved.
+
+The source code is public for viewing only. You may not copy, modify or distribute the mod or its parts (code, textures, models, sounds, translations) without written permission from the author. See [LICENSE.txt](LICENSE.txt) for details.
+
+---
+
+# Chopping Mod (Русский)
+
 Реалистичная колка дров для **Minecraft 1.20.1** на **Forge 47.2.0+** (мод id: `woodsplitter`).
 
 Ставишь чурку на колоду, берёшь колун — и вперёд. В холодных биомах дерево колется легче.
@@ -38,17 +81,3 @@
 © 2026 MrKrijl Team. Все права защищены.
 
 Исходный код открыт для просмотра. Копировать, изменять и распространять мод или его части (код, текстуры, модели, звуки, переводы) без письменного разрешения автора нельзя. Подробнее — в файле [LICENSE.txt](LICENSE.txt).
-
----
-
-# Chopping Mod (English)
-
-A realistic wood chopping mod for **Minecraft 1.20.1** on **Forge 47.2.0+** (mod id: `woodsplitter`).
-
-Put a log on the chopping block, take a splitting axe and chop it. Wood splits easier in cold biomes.
-
-Features: chopping block, splitting axes (stone, copper, iron, diamond, netherite), tree felling, log chunks, firewood and bark for 8 wood species, woodpile, sawmill (1 input, 1 output, no fuel), stove (3 inputs, 3 outputs, fuel slot, ash), stamina, advancements and `/woodsplitter stats`, config.
-
-Install: put `woodsplitter-1.6.2.jar` from the [`releases`](releases) folder into your `mods` folder.
-
-© 2026 MrKrijl Team. All rights reserved. The source code is public for viewing only. See [LICENSE.txt](LICENSE.txt).
